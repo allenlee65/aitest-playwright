@@ -1,0 +1,58 @@
+{
+  "name": "automationexercise-e2e",
+  "version": "0.1.0",
+  "private": true,
+  "description": "End-to-end automation framework for automationexercise.com (UI + API + reporting + CI).",
+  "scripts": {
+    "prepare": "husky",
+    "lint": "eslint . --ext .ts",
+    "format": "prettier --write .",
+    "test:ui": "playwright test -c ui/playwright.config.ts",
+    "test:ui:headed": "PLAYWRIGHT_HEADFUL=1 playwright test -c ui/playwright.config.ts --headed",
+    "test:ui:ci": "playwright test -c ui/playwright.config.ts --reporter=line,junit,allure-playwright",
+    "test:ui:smoke": "playwright test -c ui/playwright.config.ts -g @smoke",
+    "test:ui:regression": "playwright test -c ui/playwright.config.ts -g @regression",
+    "test:api": "playwright test -c api/playwright.api.config.ts",
+    "test:api:ci": "playwright test -c api/playwright.api.config.ts --reporter=line,junit,allure-playwright",
+    "report:allure:clean": "rm -rf allure-results allure-report",
+    "report:allure:open": "allure generate --clean && allure open",
+    "report:html": "playwright show-report",
+    "postinstall": "playwright install --with-deps",
+    "typecheck": "tsc -p tsconfig.json",
+    "perf:api:smoke": "k6 run performance/k6_products_smoke.js",
+    "ci:smoke": "npm run typecheck && npm run lint && npm run test:ui:smoke && npm run test:api",
+    "ci:full": "npm run typecheck && npm run lint && npm run test:ui:ci && npm run test:api:ci",
+    "clean": "git clean -fdX || true"
+  },
+  "devDependencies": {
+    "@eslint/js": "^9.33.0",
+    "@playwright/test": "^1.47.0",
+    "@types/node": "^24.3.0",
+    "@typescript-eslint/eslint-plugin": "^8.0.0",
+    "@typescript-eslint/parser": "^8.0.0",
+    "ajv": "^8.12.0",
+    "allure-commandline": "^2.29.0",
+    "allure-playwright": "^2.13.0",
+    "eslint": "^9.0.0",
+    "husky": "^9.0.0",
+    "lint-staged": "^15.0.0",
+    "prettier": "^3.2.5",
+    "typescript": "^5.4.0",
+    "typescript-eslint": "^8.39.1",
+    "zod": "^3.23.8"
+  },
+  "lint-staged": {
+    "*.{ts,js,json,md,yml,yaml}": [
+      "prettier --write"
+    ],
+    "ui/**/*.ts": [
+      "eslint --fix"
+    ],
+    "api/**/*.ts": [
+      "eslint --fix"
+    ]
+  },
+  "engines": {
+    "node": ">=18 <23"
+  }
+}

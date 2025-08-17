@@ -1,0 +1,62 @@
+<testsuites id="" name="" tests="18" failures="0" skipped="0" errors="0" time="42.443555">
+<testsuite name="auth/register.spec.ts" timestamp="2025-08-17T07:25:37.856Z" hostname="chromium" tests="2" failures="0" skipped="0" time="16.88" errors="0">
+<testcase name="Auth - Register/Login/Logout › @smoke register new user" classname="auth/register.spec.ts" time="8.796">
+</testcase>
+<testcase name="Auth - Register/Login/Logout › @smoke login and logout" classname="auth/register.spec.ts" time="8.084">
+</testcase>
+</testsuite>
+<testsuite name="cart/cart.spec.ts" timestamp="2025-08-17T07:25:37.856Z" hostname="chromium" tests="1" failures="0" skipped="0" time="8.723" errors="0">
+<testcase name="Cart and Checkout › @smoke add to cart and verify" classname="cart/cart.spec.ts" time="8.723">
+</testcase>
+</testsuite>
+<testsuite name="catalog/products.spec.ts" timestamp="2025-08-17T07:25:37.856Z" hostname="chromium" tests="2" failures="0" skipped="0" time="19.934" errors="0">
+<testcase name="Catalog - Products › @smoke view all products and product details" classname="catalog/products.spec.ts" time="13.934">
+</testcase>
+<testcase name="Catalog - Products › @smoke search products" classname="catalog/products.spec.ts" time="6">
+</testcase>
+</testsuite>
+<testsuite name="marketing/subscription.spec.ts" timestamp="2025-08-17T07:25:37.856Z" hostname="chromium" tests="1" failures="0" skipped="0" time="4.313" errors="0">
+<testcase name="Marketing - Subscription › @smoke subscribe on home page" classname="marketing/subscription.spec.ts" time="4.313">
+</testcase>
+</testsuite>
+<testsuite name="auth/register.spec.ts" timestamp="2025-08-17T07:25:37.856Z" hostname="firefox" tests="2" failures="0" skipped="0" time="15.744" errors="0">
+<testcase name="Auth - Register/Login/Logout › @smoke register new user" classname="auth/register.spec.ts" time="7.917">
+</testcase>
+<testcase name="Auth - Register/Login/Logout › @smoke login and logout" classname="auth/register.spec.ts" time="7.827">
+</testcase>
+</testsuite>
+<testsuite name="cart/cart.spec.ts" timestamp="2025-08-17T07:25:37.856Z" hostname="firefox" tests="1" failures="0" skipped="0" time="7.68" errors="0">
+<testcase name="Cart and Checkout › @smoke add to cart and verify" classname="cart/cart.spec.ts" time="7.68">
+</testcase>
+</testsuite>
+<testsuite name="catalog/products.spec.ts" timestamp="2025-08-17T07:25:37.856Z" hostname="firefox" tests="2" failures="0" skipped="0" time="13.471" errors="0">
+<testcase name="Catalog - Products › @smoke view all products and product details" classname="catalog/products.spec.ts" time="7.653">
+</testcase>
+<testcase name="Catalog - Products › @smoke search products" classname="catalog/products.spec.ts" time="5.818">
+</testcase>
+</testsuite>
+<testsuite name="marketing/subscription.spec.ts" timestamp="2025-08-17T07:25:37.856Z" hostname="firefox" tests="1" failures="0" skipped="0" time="5.277" errors="0">
+<testcase name="Marketing - Subscription › @smoke subscribe on home page" classname="marketing/subscription.spec.ts" time="5.277">
+</testcase>
+</testsuite>
+<testsuite name="auth/register.spec.ts" timestamp="2025-08-17T07:25:37.856Z" hostname="webkit" tests="2" failures="0" skipped="0" time="17.035" errors="0">
+<testcase name="Auth - Register/Login/Logout › @smoke register new user" classname="auth/register.spec.ts" time="8.526">
+</testcase>
+<testcase name="Auth - Register/Login/Logout › @smoke login and logout" classname="auth/register.spec.ts" time="8.509">
+</testcase>
+</testsuite>
+<testsuite name="cart/cart.spec.ts" timestamp="2025-08-17T07:25:37.856Z" hostname="webkit" tests="1" failures="0" skipped="0" time="9.549" errors="0">
+<testcase name="Cart and Checkout › @smoke add to cart and verify" classname="cart/cart.spec.ts" time="9.549">
+</testcase>
+</testsuite>
+<testsuite name="catalog/products.spec.ts" timestamp="2025-08-17T07:25:37.856Z" hostname="webkit" tests="2" failures="0" skipped="0" time="13.801" errors="0">
+<testcase name="Catalog - Products › @smoke view all products and product details" classname="catalog/products.spec.ts" time="7.202">
+</testcase>
+<testcase name="Catalog - Products › @smoke search products" classname="catalog/products.spec.ts" time="6.599">
+</testcase>
+</testsuite>
+<testsuite name="marketing/subscription.spec.ts" timestamp="2025-08-17T07:25:37.856Z" hostname="webkit" tests="1" failures="0" skipped="0" time="5.57" errors="0">
+<testcase name="Marketing - Subscription › @smoke subscribe on home page" classname="marketing/subscription.spec.ts" time="5.57">
+</testcase>
+</testsuite>
+</testsuites>

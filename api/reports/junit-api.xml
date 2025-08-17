@@ -1,0 +1,382 @@
+<testsuites id="" name="" tests="4" failures="3" skipped="0" errors="0" time="9.376458999999974">
+<testsuite name="api.spec.ts" timestamp="2025-08-17T14:01:42.675Z" hostname="" tests="4" failures="3" skipped="0" time="6.639" errors="0">
+<testcase name="Public API - productsList &amp; brandsList › @api GET /api/productsList returns 200 and matches schema" classname="api.spec.ts" time="2.995">
+<failure message="api.spec.ts:7:7 @api GET /api/productsList returns 200 and matches schema" type="FAILURE">
+<![CDATA[  api.spec.ts:7:7 › Public API - productsList & brandsList › @api GET /api/productsList returns 200 and matches schema 
+
+    Error: Schema validation failed: [
+      {
+        "instancePath": "/products/0/category",
+        "schemaPath": "#/properties/products/items/properties/category/type",
+        "keyword": "type",
+        "params": {
+          "type": "string"
+        },
+        "message": "must be string"
+      },
+      {
+        "instancePath": "/products/1/category",
+        "schemaPath": "#/properties/products/items/properties/category/type",
+        "keyword": "type",
+        "params": {
+          "type": "string"
+        },
+        "message": "must be string"
+      },
+      {
+        "instancePath": "/products/2/category",
+        "schemaPath": "#/properties/products/items/properties/category/type",
+        "keyword": "type",
+        "params": {
+          "type": "string"
+        },
+        "message": "must be string"
+      },
+      {
+        "instancePath": "/products/3/category",
+        "schemaPath": "#/properties/products/items/properties/category/type",
+        "keyword": "type",
+        "params": {
+          "type": "string"
+        },
+        "message": "must be string"
+      },
+      {
+        "instancePath": "/products/4/category",
+        "schemaPath": "#/properties/products/items/properties/category/type",
+        "keyword": "type",
+        "params": {
+          "type": "string"
+        },
+        "message": "must be string"
+      },
+      {
+        "instancePath": "/products/5/category",
+        "schemaPath": "#/properties/products/items/properties/category/type",
+        "keyword": "type",
+        "params": {
+          "type": "string"
+        },
+        "message": "must be string"
+      },
+      {
+        "instancePath": "/products/6/category",
+        "schemaPath": "#/properties/products/items/properties/category/type",
+        "keyword": "type",
+        "params": {
+          "type": "string"
+        },
+        "message": "must be string"
+      },
+      {
+        "instancePath": "/products/7/category",
+        "schemaPath": "#/properties/products/items/properties/category/type",
+        "keyword": "type",
+        "params": {
+          "type": "string"
+        },
+        "message": "must be string"
+      },
+      {
+        "instancePath": "/products/8/category",
+        "schemaPath": "#/properties/products/items/properties/category/type",
+        "keyword": "type",
+        "params": {
+          "type": "string"
+        },
+        "message": "must be string"
+      },
+      {
+        "instancePath": "/products/9/category",
+        "schemaPath": "#/properties/products/items/properties/category/type",
+        "keyword": "type",
+        "params": {
+          "type": "string"
+        },
+        "message": "must be string"
+      },
+      {
+        "instancePath": "/products/10/category",
+        "schemaPath": "#/properties/products/items/properties/category/type",
+        "keyword": "type",
+        "params": {
+          "type": "string"
+        },
+        "message": "must be string"
+      },
+      {
+        "instancePath": "/products/11/category",
+        "schemaPath": "#/properties/products/items/properties/category/type",
+        "keyword": "type",
+        "params": {
+          "type": "string"
+        },
+        "message": "must be string"
+      },
+      {
+        "instancePath": "/products/12/category",
+        "schemaPath": "#/properties/products/items/properties/category/type",
+        "keyword": "type",
+        "params": {
+          "type": "string"
+        },
+        "message": "must be string"
+      },
+      {
+        "instancePath": "/products/13/category",
+        "schemaPath": "#/properties/products/items/properties/category/type",
+        "keyword": "type",
+        "params": {
+          "type": "string"
+        },
+        "message": "must be string"
+      },
+      {
+        "instancePath": "/products/14/category",
+        "schemaPath": "#/properties/products/items/properties/category/type",
+        "keyword": "type",
+        "params": {
+          "type": "string"
+        },
+        "message": "must be string"
+      },
+      {
+        "instancePath": "/products/15/category",
+        "schemaPath": "#/properties/products/items/properties/category/type",
+        "keyword": "type",
+        "params": {
+          "type": "string"
+        },
+        "message": "must be string"
+      },
+      {
+        "instancePath": "/products/16/category",
+        "schemaPath": "#/properties/products/items/properties/category/type",
+        "keyword": "type",
+        "params": {
+          "type": "string"
+        },
+        "message": "must be string"
+      },
+      {
+        "instancePath": "/products/17/category",
+        "schemaPath": "#/properties/products/items/properties/category/type",
+        "keyword": "type",
+        "params": {
+          "type": "string"
+        },
+        "message": "must be string"
+      },
+      {
+        "instancePath": "/products/18/category",
+        "schemaPath": "#/properties/products/items/properties/category/type",
+        "keyword": "type",
+        "params": {
+          "type": "string"
+        },
+        "message": "must be string"
+      },
+      {
+        "instancePath": "/products/19/category",
+        "schemaPath": "#/properties/products/items/properties/category/type",
+        "keyword": "type",
+        "params": {
+          "type": "string"
+        },
+        "message": "must be string"
+      },
+      {
+        "instancePath": "/products/20/category",
+        "schemaPath": "#/properties/products/items/properties/category/type",
+        "keyword": "type",
+        "params": {
+          "type": "string"
+        },
+        "message": "must be string"
+      },
+      {
+        "instancePath": "/products/21/category",
+        "schemaPath": "#/properties/products/items/properties/category/type",
+        "keyword": "type",
+        "params": {
+          "type": "string"
+        },
+        "message": "must be string"
+      },
+      {
+        "instancePath": "/products/22/category",
+        "schemaPath": "#/properties/products/items/properties/category/type",
+        "keyword": "type",
+        "params": {
+          "type": "string"
+        },
+        "message": "must be string"
+      },
+      {
+        "instancePath": "/products/23/category",
+        "schemaPath": "#/properties/products/items/properties/category/type",
+        "keyword": "type",
+        "params": {
+          "type": "string"
+        },
+        "message": "must be string"
+      },
+      {
+        "instancePath": "/products/24/category",
+        "schemaPath": "#/properties/products/items/properties/category/type",
+        "keyword": "type",
+        "params": {
+          "type": "string"
+        },
+        "message": "must be string"
+      },
+      {
+        "instancePath": "/products/25/category",
+        "schemaPath": "#/properties/products/items/properties/category/type",
+        "keyword": "type",
+        "params": {
+          "type": "string"
+        },
+        "message": "must be string"
+      },
+      {
+        "instancePath": "/products/26/category",
+        "schemaPath": "#/properties/products/items/properties/category/type",
+        "keyword": "type",
+        "params": {
+          "type": "string"
+        },
+        "message": "must be string"
+      },
+      {
+        "instancePath": "/products/27/category",
+        "schemaPath": "#/properties/products/items/properties/category/type",
+        "keyword": "type",
+        "params": {
+          "type": "string"
+        },
+        "message": "must be string"
+      },
+      {
+        "instancePath": "/products/28/category",
+        "schemaPath": "#/properties/products/items/properties/category/type",
+        "keyword": "type",
+        "params": {
+          "type": "string"
+        },
+        "message": "must be string"
+      },
+      {
+        "instancePath": "/products/29/category",
+        "schemaPath": "#/properties/products/items/properties/category/type",
+        "keyword": "type",
+        "params": {
+          "type": "string"
+        },
+        "message": "must be string"
+      },
+      {
+        "instancePath": "/products/30/category",
+        "schemaPath": "#/properties/products/items/properties/category/type",
+        "keyword": "type",
+        "params": {
+          "type": "string"
+        },
+        "message": "must be string"
+      },
+      {
+        "instancePath": "/products/31/category",
+        "schemaPath": "#/properties/products/items/properties/category/type",
+        "keyword": "type",
+        "params": {
+          "type": "string"
+        },
+        "message": "must be string"
+      },
+      {
+        "instancePath": "/products/32/category",
+        "schemaPath": "#/properties/products/items/properties/category/type",
+        "keyword": "type",
+        "params": {
+          "type": "string"
+        },
+        "message": "must be string"
+      },
+      {
+        "instancePath": "/products/33/category",
+        "schemaPath": "#/properties/products/items/properties/category/type",
+        "keyword": "type",
+        "params": {
+          "type": "string"
+        },
+        "message": "must be string"
+      }
+    ]
+
+       at ../utils/jsonSchema.ts:10
+
+       8 |   if (!valid) {
+       9 |     const details = JSON.stringify(validate.errors, null, 2);
+    > 10 |     throw new Error(`Schema validation failed: ${details}`);
+         |           ^
+      11 |   }
+      12 | }
+      13 |
+        at validate (/temp/tmp7/automationexercise-e2e/api/utils/jsonSchema.ts:10:11)
+        at /temp/tmp7/automationexercise-e2e/api/tests/api.spec.ts:12:13
+]]>
+</failure>
+<system-err>
+<![CDATA[strict mode: use allowUnionTypes to allow union type keyword at "#/properties/products/items/properties/id" (strictTypes)
+strict mode: use allowUnionTypes to allow union type keyword at "#/properties/products/items/properties/price" (strictTypes)
+]]>
+</system-err>
+</testcase>
+<testcase name="Public API - productsList &amp; brandsList › @api negative: POST /api/productsList not supported" classname="api.spec.ts" time="2.309">
+<failure message="api.spec.ts:17:7 @api negative: POST /api/productsList not supported" type="FAILURE">
+<![CDATA[  api.spec.ts:17:7 › Public API - productsList & brandsList › @api negative: POST /api/productsList not supported 
+
+    Error: expect(received).toContain(expected) // indexOf
+
+    Expected value: 200
+    Received array: [400, 405, 404]
+
+      18 |     const ctx = await request.newContext({ baseURL });
+      19 |     const res = await ctx.post('/api/productsList', { data: {} });
+    > 20 |     expect([400, 405, 404]).toContain(res.status());
+         |                             ^
+      21 |   });
+      22 |
+      23 |   test('@api GET /api/brandsList returns 200 and matches schema', async ({ baseURL }) => {
+        at /temp/tmp7/automationexercise-e2e/api/tests/api.spec.ts:20:29
+]]>
+</failure>
+</testcase>
+<testcase name="Public API - productsList &amp; brandsList › @api GET /api/brandsList returns 200 and matches schema" classname="api.spec.ts" time="0.744">
+<system-err>
+<![CDATA[strict mode: use allowUnionTypes to allow union type keyword at "#/properties/brands/items/properties/id" (strictTypes)
+]]>
+</system-err>
+</testcase>
+<testcase name="Public API - productsList &amp; brandsList › @api negative: PUT /api/brandsList not supported" classname="api.spec.ts" time="0.591">
+<failure message="api.spec.ts:33:7 @api negative: PUT /api/brandsList not supported" type="FAILURE">
+<![CDATA[  api.spec.ts:33:7 › Public API - productsList & brandsList › @api negative: PUT /api/brandsList not supported 
+
+    Error: expect(received).toContain(expected) // indexOf
+
+    Expected value: 200
+    Received array: [400, 405, 404]
+
+      34 |     const ctx = await request.newContext({ baseURL });
+      35 |     const res = await ctx.put('/api/brandsList', { data: {} });
+    > 36 |     expect([400, 405, 404]).toContain(res.status());
+         |                             ^
+      37 |   });
+      38 | });
+      39 |
+        at /temp/tmp7/automationexercise-e2e/api/tests/api.spec.ts:36:29
+]]>
+</failure>
+</testcase>
+</testsuite>
+</testsuites>
