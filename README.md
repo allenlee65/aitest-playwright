@@ -10,11 +10,11 @@ End-to-end automation framework for https://automationexercise.com
 
 ## Quick Start
 
-npm ci
-npm run test:ui
-npm run test:api
-npm run report:html
-npm run report:allure:open
+- npm ci
+- npm run test:ui
+- npm run test:api
+- npm run report:html
+- npm run report:allure:open
 
 ## Environment
 
