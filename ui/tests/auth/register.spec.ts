@@ -9,7 +9,7 @@ test.describe('Auth - Register/Login/Logout', () => {
     const auth = new AuthPage(page);
     await home.goto();
     await home.openSignupLogin();
-    await auth.register(userFactory());
+    await auth.register();
   });
 
   test('@smoke login and logout', async ({ page }) => {

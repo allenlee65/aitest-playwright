@@ -6,6 +6,6 @@ export default defineConfig({
   retries: process.env.CI ? 1 : 0,
   reporter: [['list'], ['junit', { outputFile: 'reports/junit-api.xml' }], ['allure-playwright']],
   use: {
-    baseURL: process.env.BASE_URL || 'https://automationexercise.com',
+    baseURL: process.env.BASE_API_URL || 'https://automationexercise.com/api',
   },
 });
