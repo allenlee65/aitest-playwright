@@ -67,7 +67,7 @@ test.describe('AutomationExercise API Practice Suite', () => {
     expect(data.message).toContain('missing');
   });
 
-  test('API 9: DELETE /api/verifyLogin → 405', async ({ request }) => {
+  test('API 9: DELETE /api/verifyLogin → 200', async ({ request }) => {
     const response = await request.delete(`${base}/api/verifyLogin`);
     expect([200]).toContain(response.status());
   });
